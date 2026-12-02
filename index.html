@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TutorX — Learn, Practice, Achieve">
+  <title>TutorX | Learn • Practice • Achieve</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="TutorX home">
+      <span class="mascot" aria-hidden="true">🤖</span>
+      <span><strong>TutorX</strong><small>Learn • Practice • Achieve</small></span>
+    </a>
+    <button id="menuButton" class="menu-button" aria-label="Open navigation">☰</button>
+  </header>
+
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <nav>
+        <button class="nav-link active" data-page="home">⌂ <span>Home</span></button>
+        <button class="nav-link" data-page="chat">✦ <span>AI Tutor</span></button>
+        <button class="nav-link" data-page="files">▤ <span>My Files</span></button>
+        <button class="nav-link" data-page="progress">▥ <span>Progress</span></button>
+        <button class="nav-link" data-page="clubs">♧ <span>Clubs</span></button>
+        <button class="nav-link" data-page="account">⚙ <span>Account</span></button>
+      </nav>
+      <div class="sidebar-note">A brighter way to learn.</div>
+    </aside>
+
+    <main>
+      <section class="page active" id="home">
+        <div class="hero">
+          <div>
+            <p class="eyebrow">WELCOME TO YOUR LEARNING SPACE</p>
+            <h1>Big ideas start<br>with one question.</h1>
+            <p class="hero-copy">Meet your learning companion. Explore, practise, and grow at your own pace.</p>
+            <p class="gold-script">Learn • Practice • Achieve</p>
+            <button class="gold-button" data-go="chat">Ask your tutor <span>→</span></button>
+          </div>
+          <div class="hero-mascot" aria-label="TutorX robot mascot">
+            <div class="spark spark-one">✦</div><div class="spark spark-two">✧</div>
+            <div class="cap">▰</div>
+            <div class="robot-face"><span>⌒　⌒</span><b>◡</b></div>
+            <div class="robot-ear left"></div><div class="robot-ear right"></div>
+            <div class="book">📘</div>
+          </div>
+        </div>
+
+        <section class="content-section">
+          <div class="section-heading"><div><p class="eyebrow">LET'S GET STARTED</p><h2>Choose your age group</h2></div></div>
+          <div class="age-grid">
+            <button class="age-card" data-age="1–4"><span class="mini-robot">🤖</span><strong>Ages 1–4</strong><small>Little learners</small></button>
+            <button class="age-card" data-age="5–8"><span class="mini-robot">🤖</span><strong>Ages 5–8</strong><small>Young learners</small></button>
+            <button class="age-card" data-age="9–12"><span class="mini-robot">🤖</span><strong>Ages 9–12</strong><small>Growing learners</small></button>
+            <button class="age-card" data-age="13–16"><span class="mini-robot">🤖</span><strong>Ages 13–16</strong><small>Teen learners</small></button>
+            <button class="age-card" data-age="17+"><span class="mini-robot">🤖</span><strong>Ages 17+</strong><small>Advanced learning</small></button>
+          </div>
+          <p id="ageStatus" class="muted status-line">Choose an age group to personalise explanations.</p>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading"><div><p class="eyebrow">YOUR NEXT STEP</p><h2>Quick start</h2></div></div>
+          <div class="quick-grid">
+            <button class="quick-card" data-go="chat"><span>✦</span><strong>Ask a question</strong><small>Get help understanding a topic</small></button>
+            <button class="quick-card" data-go="chat" data-prompt="Explain this lesson to me: "><span>▤</span><strong>Explain a lesson</strong><small>Make tricky ideas clearer</small></button>
+            <button class="quick-card" data-go="chat" data-prompt="Create a short practice quiz about: "><span>✓</span><strong>Practise a topic</strong><small>Check what you have learned</small></button>
+            <button class="quick-card" data-go="files"><span>↥</span><strong>My worksheets</strong><small>Keep your learning organised</small></button>
+          </div>
+        </section>
+      </section>
+
+      <section class="page" id="chat">
+        <div class="page-heading"><p class="eyebrow">YOUR LEARNING COMPANION</p><h1>AI Tutor</h1><p>Ask a school question and get an age-appropriate explanation.</p></div>
+        <div class="panel">
+          <div class="notice">Sign in to use your personal tutor. Your question is sent to the TutorX server.</div>
+          <label for="chatAge">Age group</label>
+          <select id="chatAge"><option value="">Choose age group</option><option>1–4</option><option>5–8</option><option>9–12</option><option>13–16</option><option>17+</option></select>
+          <label for="question">Your question</label>
+          <textarea id="question" rows="4" maxlength="3000" placeholder="What would you like help learning?"></textarea>
+          <button class="gold-button" id="sendQuestion">Send question →</button>
+          <div id="answer" class="answer" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="page" id="files">
+        <div class="page-heading"><p class="eyebrow">YOUR WORKSPACE</p><h1>My Files</h1><p>Worksheet upload will be enabled after private file storage is configured.</p></div>
+        <div class="panel"><div class="upload-symbol">↥</div><h2>Keep your worksheets together</h2><p class="muted">The starter version does not upload files yet. We will add private storage and file safety checks before enabling this feature.</p></div>
+      </section>
+
+      <section class="page" id="progress">
+        <div class="page-heading"><p class="eyebrow">YOUR LEARNING JOURNEY</p><h1>Progress</h1><p>See your learning activity.</p></div>
+        <div class="panel"><button class="outline-button" id="loadProgress">Load my progress</button><div id="progressResult" class="muted result-space">Sign in first to view saved progress.</div></div>
+      </section>
+
+      <section class="page" id="clubs">
+        <div class="page-heading"><p class="eyebrow">LEARN TOGETHER</p><h1>Clubs</h1><p>Explore shared interests in a moderated learning community.</p></div>
+        <div class="notice warning">Club discovery only in this starter. Member chat and direct messages are intentionally not enabled.</div>
+        <div class="panel"><h2>Available clubs</h2><div id="clubList" class="club-list">Loading clubs…</div></div>
+        <div class="panel"><h2>Suggest a club</h2><label for="clubName">Club name</label><input id="clubName" maxlength="50" placeholder="e.g. Space Explorers"><label for="clubDescription">Description</label><input id="clubDescription" maxlength="250" placeholder="What will members learn about?"><button class="gold-button" id="createClub">Create club →</button><p id="clubStatus" class="muted"></p></div>
+      </section>
+
+      <section class="page" id="account">
+        <div class="page-heading"><p class="eyebrow">YOUR ACCOUNT</p><h1>Sign in or register</h1><p>Use a supervised account setup. Do not use someone else's email or share your password.</p></div>
+        <div class="account-grid">
+          <div class="panel"><h2>Sign in</h2><label for="loginEmail">Email</label><input id="loginEmail" type="email" autocomplete="email"><label for="loginPassword">Password</label><input id="loginPassword" type="password" autocomplete="current-password"><button class="gold-button" id="loginButton">Sign in</button></div>
+          <div class="panel"><h2>Create account</h2><label for="displayName">Display name</label><input id="displayName" maxlength="50"><label for="registerEmail">Email</label><input id="registerEmail" type="email" autocomplete="email"><label for="registerPassword">Password (12+ characters)</label><input id="registerPassword" type="password" minlength="12" autocomplete="new-password"><button class="gold-button" id="registerButton">Create account</button></div>
+        </div>
+        <p id="accountStatus" class="muted status-line"></p>
+        <button class="outline-button" id="logoutButton">Sign out</button>
+      </section>
+    </main>
+  </div>
+  <footer>© TutorX · Learn • Practice • Achieve</footer>
+  <script src="/script.js"></script>
+</body>
+</html>
